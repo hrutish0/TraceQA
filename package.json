@@ -1,0 +1,37 @@
+{
+  "name": "traceqa-react",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "latest",
+    "@supabase/supabase-js": "^2",
+    "@tailwindcss/postcss": "^4",
+    "class-variance-authority": "latest",
+    "exceljs": "^4",
+    "jspdf": "latest",
+    "jspdf-autotable": "latest",
+    "lucide-react": "latest",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-is": "^19",
+    "recharts": "^3",
+    "tailwindcss": "^4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "prettier": "latest",
+    "typescript": "^5",
+    "vite": "^7",
+    "vite-plugin-singlefile": "^2"
+  },
+  "type": "module"
+}
